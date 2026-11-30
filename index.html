@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birhanu Abay | Information Technology Education &amp; Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Birhanu Abay — Information Technology Education student at Bahir Dar University, Ethiopia. Projects in C++, Java, HTML, CSS, JavaScript, and C#."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Glassmorphic Header -->
+  <header class="site-header" id="topHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">&lt;BA /&gt;</span>
+        <span class="brand-text" data-i18n="brandName">Birhanu Abay</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#home" class="active" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About Me</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="pill-btn"
+          id="langToggle"
+          aria-label="Switch language between English and Amharic"
+        >
+          አማ / EN
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle dark and light theme"
+          title="Toggle theme"
+        >
+          <span id="themeIcon">☀️</span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">IT Education • Bahir Dar University</span>
+          </div>
+
+          <h1 data-i18n="heroTitle">
+            Hi, I'm <span class="gradient-text">Birhanu Abay</span>.
+          </h1>
+          <p class="hero-tagline" data-i18n="heroTagline">
+            Information Technology Education Student &amp; Aspiring Software/Web Developer
+          </p>
+          <p class="lead" data-i18n="heroSubtitle">
+            Based in Bahir Dar, Ethiopia, I combine foundational programming experience
+            in C++ and Java with active hands-on learning in HTML, CSS, JavaScript, and
+            C# to build clean, practical digital solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="heroBtnProjects">
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="heroBtnContact">
+              Contact Me
+            </a>
+            <button type="button" class="btn btn-outline js-download-cv" data-i18n="heroBtnCv">
+              Download CV
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <strong data-i18n="metaDeptLabel">Department</strong>
+              <span data-i18n="metaDeptValue">IT Education</span>
+            </div>
+            <div class="meta-item">
+              <strong data-i18n="metaLocationLabel">Location</strong>
+              <span data-i18n="metaLocationValue">Bahir Dar, Ethiopia</span>
+            </div>
+            <div class="meta-item">
+              <strong data-i18n="metaLearningLabel">Active Stack</strong>
+              <span>HTML, CSS, JS, C#</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Card -->
+        <aside class="profile-card reveal" aria-label="Birhanu Abay developer card">
+          <div class="profile-glow" aria-hidden="true"></div>
+          <div class="profile-photo-wrap">
+            <img
+              src="bbb.html/photo.abab.jpg"
+              alt="Birhanu Abay"
+              class="profile-photo"
+              id="profilePhoto"
+            />
+            <div class="avatar-ring" id="avatarFallback" aria-hidden="true" hidden>
+              <span class="avatar-initials">BA</span>
+            </div>
+          </div>
+          <h2 class="profile-name" data-i18n="brandName">Birhanu Abay</h2>
+          <p class="profile-role" data-i18n="profileRole">
+            Information Technology Education • BDU
+          </p>
+          <p class="profile-location">
+            <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-i18n="metaLocationValue">Bahir Dar, Ethiopia</span>
+          </p>
+
+          <ul class="profile-highlights">
+            <li data-i18n="highlight1">C++ Mobile Banking academic project</li>
+            <li data-i18n="highlight2">Java Vehicle Contract system</li>
+            <li data-i18n="highlight3">Learning HTML, CSS, JS &amp; C#</li>
+          </ul>
+
+          <div class="profile-links">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.82-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#cv" class="social-chip" data-i18n="profileCvLink">Resume</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="aboutEyebrow">01 / Profile</span>
+          <h2 data-i18n="aboutTitle">About Me</h2>
+        </div>
+
+        <div class="two-col">
+          <article class="card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 data-i18n="aboutStoryTitle">Professional Introduction</h3>
+            <p data-i18n="aboutStoryP1">
+              I am Birhanu Abay, an undergraduate student in the Department of
+              Information Technology Education at Bahir Dar University in Bahir Dar,
+              Ethiopia. My academic training connects core computer programming with
+              practical technology education and problem solving.
+            </p>
+            <p data-i18n="aboutStoryP2">
+              Through earlier coursework, I built foundational projects using C++ and
+              Java. Currently, I am focused on expanding my practical engineering skills
+              in HTML5, CSS3, JavaScript, and C# to prepare for software development
+              internships and collaborative tech opportunities.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="aboutGoalTitle">Interests &amp; Career Direction</h3>
+            <p data-i18n="aboutGoalP1">
+              I am passionate about responsive web development, clean object-oriented
+              programming, and building accessible digital tools that support learners
+              and communities.
+            </p>
+            <div class="goal-callout">
+              <strong data-i18n="careerGoalLabel">Career Goal</strong>
+              <p data-i18n="careerGoalText">
+                To grow into a capable software &amp; web developer and IT educator—contributing
+                to real-world projects, gaining hands-on internship experience, and sharing
+                practical technical knowledge.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (Clean Vertical Timeline) -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="eduEyebrow">02 / Academic Background</span>
+          <h2 data-i18n="eduTitle">Education</h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <article class="timeline-entry reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-year" data-i18n="eduYear">Undergraduate – Present</span>
+                <span class="timeline-location" data-i18n="metaLocationValue">Bahir Dar, Ethiopia</span>
+              </div>
+              <h3 data-i18n="eduDegree">Information Technology Education</h3>
+              <p class="edu-institution" data-i18n="eduSchool">
+                Bahir Dar University — Department of Information Technology Education
+              </p>
+              <p class="muted" data-i18n="eduDesc">
+                Coursework covering programming fundamentals (C++), object-oriented
+                programming (Java), web technologies, database concepts, and IT
+                instructional methods.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-entry reveal">
+            <div class="timeline-node node-secondary" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-year" data-i18n="eduFocusYear">Ongoing Practice</span>
+                <span class="timeline-location" data-i18n="eduFocusTag">Self-Directed Learning</span>
+              </div>
+              <h3 data-i18n="eduFocusTitle">Modern Web &amp; C# Development</h3>
+              <p class="edu-institution" data-i18n="eduFocusPlace">
+                Hands-On Project Building &amp; Version Control
+              </p>
+              <p class="muted" data-i18n="eduFocusDesc">
+                Building responsive web interfaces with HTML5, CSS3, and JavaScript,
+                practicing C# programming, and organizing projects using Git and GitHub.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section with Technology Icons -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="skillsEyebrow">03 / Technical Stack</span>
+          <h2 data-i18n="skillsTitle">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Web Development -->
+          <article class="card skill-card reveal">
+            <div class="skill-header">
+              <span class="status-dot learning"></span>
+              <h3 data-i18n="skillCatWeb">Web Development</h3>
+            </div>
+            <p class="muted" data-i18n="skillCatWebDesc">
+              Actively learning front-end fundamentals and responsive UI design.
+            </p>
+            <div class="skill-icon-grid">
+              <div class="skill-chip">
+                <svg class="tech-icon icon-html" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 2l1.64 18.38L12 22l7.36-1.62L21 2H3zm14.31 5.95H8.83l.22 2.47h8.04l-.61 6.83L12 18.5l-4.48-1.25-.31-3.44h2.36l.16 1.75 2.27.61 2.27-.61.24-2.66H6.88L6.24 5.6h11.3l-.23 2.35z"/>
+                </svg>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-css" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 2l1.64 18.38L12 22l7.36-1.62L21 2H3zm14.2 5.75l-.55 6.13-.26 2.91L12 18l-4.39-1.21-.3-3.36h2.34l.15 1.71 2.2.6 2.21-.6.23-2.55H7.22l-.2-2.25h7.63l.21-2.34H6.81l-.21-2.25h10.8l-.2 2z"/>
+                </svg>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-js" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 3h18v18H3V3zm9.5 13.7c0 1.48-.87 2.24-2.16 2.24-.97 0-1.63-.46-2.01-1.08l1.25-.76c.22.38.45.69.92.69.44 0 .72-.17.72-.85V11h1.28v5.7zm5.42-.13c0 1.51-.95 2.37-2.42 2.37-1.29 0-2.13-.59-2.55-1.39l1.24-.72c.31.51.69.85 1.32.85.59 0 .97-.29.97-.72 0-.5-.39-.68-1.07-.98l-.37-.16c-1.07-.45-1.78-1.02-1.78-2.22 0-1.1.84-1.94 2.15-1.94.93 0 1.6.32 2.08 1.17l-1.14.73c-.25-.45-.52-.63-.94-.63-.43 0-.7.27-.7.63 0 .44.27.62.91.9l.37.16c1.26.54 1.93 1.09 1.93 2.35z"/>
+                </svg>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                <span>Responsive UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Programming Languages -->
+          <article class="card skill-card reveal">
+            <div class="skill-header">
+              <span class="status-dot foundation"></span>
+              <h3 data-i18n="skillCatLang">Programming Languages</h3>
+            </div>
+            <p class="muted" data-i18n="skillCatLangDesc">
+              Coursework programming foundations and active C# practice.
+            </p>
+            <div class="skill-icon-grid">
+              <div class="skill-chip">
+                <svg class="tech-icon icon-csharp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+                  <path d="M10.5 9.5a3 3 0 1 0 0 5"></path>
+                  <path d="M15 9.5v5M17 9.5v5M14 11h4M14 13h4"></path>
+                </svg>
+                <span>C# (Learning)</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-cpp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+                  <path d="M10 9.5a3 3 0 1 0 0 5"></path>
+                  <path d="M14 12h3M15.5 10.5v3"></path>
+                </svg>
+                <span>C++</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-java" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                  <line x1="6" y1="2" x2="6" y2="5"></line>
+                  <line x1="10" y1="2" x2="10" y2="5"></line>
+                  <line x1="14" y1="2" x2="14" y2="5"></line>
+                </svg>
+                <span>Java (OOP)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Tools & Professional Strengths -->
+          <article class="card skill-card reveal">
+            <div class="skill-header">
+              <span class="status-dot tools"></span>
+              <h3 data-i18n="skillCatTools">Tools &amp; Strengths</h3>
+            </div>
+            <p class="muted" data-i18n="skillCatToolsDesc">
+              Development environment, collaboration, and bilingual communication.
+            </p>
+            <div class="skill-icon-grid">
+              <div class="skill-chip">
+                <svg class="tech-icon icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>VS Code</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                  <line x1="6" y1="9" x2="6" y2="21"></line>
+                </svg>
+                <span>Git &amp; GitHub</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-lang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span data-i18n="tagBilingual">English &amp; Amharic</span>
+              </div>
+              <div class="skill-chip">
+                <svg class="tech-icon icon-edu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                <span data-i18n="tagTeaching">IT Education &amp; Teamwork</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="projectsEyebrow">04 / Selected Work</span>
+            <h2 data-i18n="projectsTitle">Projects</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-btn" data-filter="cpp">C++</button>
+            <button type="button" class="filter-btn" data-filter="java">Java</button>
+            <button type="button" class="filter-btn" data-filter="web">Web / C#</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal" data-category="cpp">
+            <div class="project-top">
+              <span class="project-badge">C++</span>
+              <span class="project-year" data-i18n="projLastYear">Academic Project</span>
+            </div>
+            <h3 data-i18n="proj1Title">Mobile Banking System</h3>
+            <p data-i18n="proj1Desc">
+              A console-based mobile banking simulation built in C++ supporting account
+              setup, balance inquiry, deposits, withdrawals, and fund transfers.
+            </p>
+            <div class="tech-pills">
+              <span>C++</span>
+              <span>Control Flow</span>
+              <span>Structured Logic</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="text-link open-project-modal"
+                data-project="mobile-banking"
+                data-i18n="viewDetails"
+              >
+                View details →
+              </button>
+              <a
+                href="https://github.com/yourusername"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-btn"
+              >
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span data-i18n="githubRepo">GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal" data-category="java">
+            <div class="project-top">
+              <span class="project-badge">Java</span>
+              <span class="project-year" data-i18n="projLastYear">Academic Project</span>
+            </div>
+            <h3 data-i18n="proj2Title">Vehicle Contract System</h3>
+            <p data-i18n="proj2Desc">
+              An object-oriented Java application designed to manage vehicle contract
+              records, client details, rental durations, and payment calculations.
+            </p>
+            <div class="tech-pills">
+              <span>Java</span>
+              <span>OOP</span>
+              <span>Data Modeling</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="text-link open-project-modal"
+                data-project="vehicle-contract"
+                data-i18n="viewDetails"
+              >
+                View details →
+              </button>
+              <a
+                href="https://github.com/yourusername"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-btn"
+              >
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span data-i18n="githubRepo">GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">HTML / CSS / JS</span>
+              <span class="project-year" data-i18n="projNow">Current</span>
+            </div>
+            <h3 data-i18n="proj3Title">Developer Portfolio Website</h3>
+            <p data-i18n="proj3Desc">
+              A responsive bilingual (English &amp; Amharic) developer portfolio built with
+              semantic HTML, modern CSS, and vanilla JavaScript.
+            </p>
+            <div class="tech-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="text-link open-project-modal"
+                data-project="portfolio-site"
+                data-i18n="viewDetails"
+              >
+                View details →
+              </button>
+              <a
+                href="https://github.com/yourusername"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-btn"
+              >
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span data-i18n="githubRepo">GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">C#</span>
+              <span class="project-year" data-i18n="projInProgress">In Progress</span>
+            </div>
+            <h3 data-i18n="proj4Title">C# Student Utility App</h3>
+            <p data-i18n="proj4Desc">
+              An active C# practice project (student task &amp; grade tracker) applying OOP
+              principles to build practical desktop/console utilities.
+            </p>
+            <div class="tech-pills">
+              <span>C#</span>
+              <span>.NET</span>
+              <span>OOP</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="text-link open-project-modal"
+                data-project="csharp-practice"
+                data-i18n="viewDetails"
+              >
+                View details →
+              </button>
+              <a
+                href="https://github.com/yourusername"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-btn"
+              >
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span data-i18n="githubRepo">GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Printable / Downloadable CV Section -->
+    <section id="cv" class="section section-alt">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="cvEyebrow">05 / Resume</span>
+            <h2 data-i18n="cvTitle">Curriculum Vitae (CV)</h2>
+          </div>
+          <button type="button" class="btn btn-primary no-print js-download-cv" id="printCvBtn" data-i18n="printCvBtn">
+            Download CV (PDF)
+          </button>
+        </div>
+
+        <div class="card cv-sheet reveal" id="cvSheet">
+          <div class="cv-header">
+            <div>
+              <h3 data-i18n="brandName">Birhanu Abay</h3>
+              <p class="muted" data-i18n="cvSubtitle">
+                Information Technology Education Student • Bahir Dar University
+              </p>
+            </div>
+            <div class="cv-contact-mini">
+              <span>Bahir Dar, Ethiopia</span>
+              <span>[your.email@example.com]</span>
+              <span>github.com/yourusername</span>
+            </div>
+          </div>
+
+          <div class="cv-body">
+            <div>
+              <h4 data-i18n="cvObjTitle">Career Goal</h4>
+              <p data-i18n="careerGoalText">
+                To grow into a capable software &amp; web developer and IT educator—contributing
+                to real-world projects, gaining hands-on internship experience, and sharing
+                practical technical knowledge.
+              </p>
+
+              <h4 data-i18n="cvProjTitle">Key Projects</h4>
+              <ul>
+                <li data-i18n="cvProj1">
+                  <strong>Mobile Banking System (C++):</strong> Simulated account setup,
+                  deposits, withdrawals, and transfers.
+                </li>
+                <li data-i18n="cvProj2">
+                  <strong>Vehicle Contract System (Java):</strong> Modeled vehicle and
+                  client rental contracts using OOP principles.
+                </li>
+                <li data-i18n="cvProj3">
+                  <strong>Developer Portfolio (HTML/CSS/JS):</strong> Built a responsive
+                  English/Amharic personal portfolio.
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 data-i18n="cvEduTitle">Education</h4>
+              <p data-i18n="cvEduText">
+                <strong>Information Technology Education</strong><br />
+                Bahir Dar University — Bahir Dar, Ethiopia
+              </p>
+
+              <h4 data-i18n="cvSkillsTitle">Technical Skills</h4>
+              <ul>
+                <li data-i18n="cvSkill1"><strong>Learning Now:</strong> HTML5, CSS3, JavaScript, C#</li>
+                <li data-i18n="cvSkill2"><strong>Coursework:</strong> C++, Java (OOP)</li>
+                <li data-i18n="cvSkill3"><strong>Languages:</strong> Amharic (Native), English (Working)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow" data-i18n="contactEyebrow">06 / Get In Touch</span>
+          <h2 data-i18n="contactTitle">Contact Me</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="card reveal">
+            <h3 data-i18n="contactInfoTitle">Direct Channels</h3>
+            <p class="muted" data-i18n="contactInfoDesc">
+              Open to internships, entry-level opportunities, and student developer
+              collaborations. Replace the placeholders below with your active links.
+            </p>
+
+            <div class="contact-cards">
+              <a href="mailto:your.email@example.com" class="contact-link-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="labelEmail">Email</strong>
+                  <span>your.email@example.com</span>
+                </div>
+              </a>
+
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.82-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/yourusername</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/yourusername</span>
+                </div>
+              </a>
+
+              <div class="contact-link-card contact-static">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="labelLocation">Location</strong>
+                  <span data-i18n="metaLocationValue">Bahir Dar, Ethiopia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <h3 data-i18n="formTitle">Send a Message</h3>
+            <label>
+              <span data-i18n="formName">Your Name</span>
+              <input type="text" name="name" required placeholder="Abebe Bikila" />
+            </label>
+            <label>
+              <span data-i18n="formEmail">Your Email</span>
+              <input type="email" name="email" required placeholder="name@example.com" />
+            </label>
+            <label>
+              <span data-i18n="formMessage">Message</span>
+              <textarea name="message" rows="4" required placeholder="Hello Birhanu..."></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary" data-i18n="formSubmit">
+              Send Message
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p data-i18n="footerText">
+        © 2026 Birhanu Abay — Bahir Dar, Ethiopia.
+      </p>
+      <a href="#home" data-i18n="backToTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="scroll-top-btn no-print"
+    id="scrollTopBtn"
+    aria-label="Scroll back to top"
+    title="Back to top"
+    hidden
+  >
+    ↑
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="icon-btn modal-close" id="closeModal" aria-label="Close modal">
+        ✕
+      </button>
+      <span class="project-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalSummary"></p>
+      <h4 data-i18n="modalHighlightsTitle">Key Features &amp; Notes</h4>
+      <ul id="modalHighlights"></ul>
+      <p class="modal-tip" id="modalTip"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
